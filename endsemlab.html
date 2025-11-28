@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Reusable UI Components</title>
+
+    <style>
+        /* ========== REUSABLE COMPONENTS ========== */
+
+        /* CARD COMPONENT */
+        .card {
+            width: 280px;
+            padding: 20px;
+            margin: 20px auto;
+            border-radius: 10px;
+            font-family: Arial;
+        }
+
+        .blue-card {
+            background-color: #e3f2fd;
+        }
+
+        .yellow-card {
+            background-color: #fff3cd;
+        }
+
+        /* INPUT COMPONENT */
+        .input-box {
+            width: 92%;
+            padding: 10px;
+            margin: 8px 0;
+            border: 1px solid gray;
+            border-radius: 5px;
+        }
+
+        /* BUTTON COMPONENT */
+        .btn {
+            padding: 10px 16px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .green-btn {
+            background: green;
+            color: white;
+        }
+
+        .orange-btn {
+            background: orange;
+            color: white;
+        }
+
+        /* Page styling */
+        h2 {
+            text-align: center;
+            font-family: Arial;
+        }
+
+        hr {
+            margin: 40px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- =================== PAGE 1 =================== -->
+    <h2>Home Page</h2>
+
+    <div class="card blue-card">
+        <h3>Login Card</h3>
+        <input class="input-box" type="text" placeholder="Enter username">
+        <input class="input-box" type="password" placeholder="Enter password">
+        <button class="btn green-btn">Login</button>
+    </div>
+
+    <hr>
+
+    <!-- =================== PAGE 2 =================== -->
+    <h2>About Page</h2>
+
+    <div class="card yellow-card">
+        <h3>About Card</h3>
+        <p>This page uses reusable HTML + CSS components.</p>
+        <button class="btn orange-btn">Know More</button>
+    </div>
+
+</body>
+</html>
